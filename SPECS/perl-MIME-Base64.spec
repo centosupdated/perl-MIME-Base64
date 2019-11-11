@@ -1,6 +1,6 @@
 Name:           perl-MIME-Base64
 Version:        3.15
-Release:        1000%{?dist}
+Release:        1001%{?dist}
 Summary:        Encoding and decoding of Base64 and quoted-printable strings
 # Base.xs:      (GPL+ or Artistic) and MIT (Bellcore's part)
 # Other files:  GPL+ or Artistic
@@ -56,6 +56,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 3.15-1001
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Aug 23 2018 Petr Pisar <ppisar@redhat.com> - 3.15-1000
 - Increase release not to clash with perl-bootstrap:5.24 subpackages
   (bug #1620197)
